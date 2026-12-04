@@ -19,7 +19,7 @@
 			"astro.progression_reshuffled.ProgressionReshuffled"
 		],
 		"fabric-datagen": [
-			"astro.progression_reshuffled.PRDataGenerator"
+			"astro.progression_reshuffled.datagen.PRDataGenerator"
 		],
 		"client": [
 			"astro.progression_reshuffled.PRClient"

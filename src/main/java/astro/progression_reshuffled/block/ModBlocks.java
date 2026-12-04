@@ -23,6 +23,8 @@ public class ModBlocks {
         Items.register(block);
         return block;
     }
+    public static Block RUBY_BLOCK = register("ruby_block",
+            Block::new, AbstractBlock.Settings.copy(EMERALD_BLOCK).mapColor(MapColor.RED));
 
     public static Block STELLAR_RUBBLE = register("stellar_rubble",
             Block::new, AbstractBlock.Settings.copy(ANCIENT_DEBRIS).mapColor(MapColor.PURPLE));
@@ -37,6 +39,7 @@ public class ModBlocks {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.addAfter(Blocks.NETHERITE_BLOCK, ModBlocks.ENDANIUM_BLOCK);
+            entries.addAfter(Blocks.EMERALD_BLOCK, ModBlocks.RUBY_BLOCK);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
             entries.addAfter(Blocks.ANCIENT_DEBRIS, ModBlocks.STELLAR_RUBBLE);

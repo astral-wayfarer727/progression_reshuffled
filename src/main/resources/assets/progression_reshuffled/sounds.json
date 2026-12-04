@@ -1,0 +1,75 @@
+{
+  "revenant_idle": {
+    "subtitle": "sounds.progression_reshuffled.revenant_idle",
+    "sounds": [
+      "progression_reshuffled:revenant/revenant_idle1",
+      "progression_reshuffled:revenant/revenant_idle2",
+      "progression_reshuffled:revenant/revenant_idle3"
+    ]
+  },
+  "revenant_hurt": {
+    "subtitle": "sounds.progression_reshuffled.revenant_hurt",
+    "sounds": [
+      "progression_reshuffled:revenant/revenant_hurt1",
+      "progression_reshuffled:revenant/revenant_hurt2"
+    ]
+  },
+  "revenant_death": {
+    "subtitle": "sounds.progression_reshuffled.revenant_death",
+    "sounds": [
+      "progression_reshuffled:revenant/revenant_death"
+    ]
+  },
+  "revenant_step": {
+    "subtitle": "sounds.progression_reshuffled.revenant_step",
+    "sounds": [
+      "progression_reshuffled:revenant/revenant_step1",
+      "progression_reshuffled:revenant/revenant_step2",
+      "progression_reshuffled:revenant/revenant_step3",
+      "progression_reshuffled:revenant/revenant_step4"
+    ]
+  },
+  "endersent_idle": {
+    "subtitle": "sounds.progression_reshuffled.endersent_idle",
+    "sounds": [
+      "progression_reshuffled:endersent/endersent_idle1",
+      "progression_reshuffled:endersent/endersent_idle2",
+      "progression_reshuffled:endersent/endersent_idle3",
+      "progression_reshuffled:endersent/endersent_idle4",
+      "progression_reshuffled:endersent/endersent_idle5"
+    ]
+  },
+  "endersent_hurt": {
+    "subtitle": "sounds.progression_reshuffled.endersent_hurt",
+    "sounds": [
+      "progression_reshuffled:endersent/endersent_hurt1",
+      "progression_reshuffled:endersent/endersent_hurt2",
+      "progression_reshuffled:endersent/endersent_hurt3",
+      "progression_reshuffled:endersent/endersent_hurt4"
+    ]
+  },
+  "endersent_angry": {
+    "subtitle": "sounds.progression_reshuffled.endersent_angry",
+    "sounds": [
+      "progression_reshuffled:endersent/endersent_angry1",
+      "progression_reshuffled:endersent/endersent_angry2",
+      "progression_reshuffled:endersent/endersent_angry3",
+      "progression_reshuffled:endersent/endersent_angry4"
+    ]
+  },
+  "endersent_death": {
+    "subtitle": "sounds.progression_reshuffled.endersent_death",
+    "sounds": [
+      "progression_reshuffled:endersent/endersent_death"
+    ]
+  },
+  "endersent_step": {
+    "subtitle": "sounds.progression_reshuffled.endersent_step",
+    "sounds": [
+      "progression_reshuffled:endersent/endersent_step1",
+      "progression_reshuffled:endersent/endersent_step2",
+      "progression_reshuffled:endersent/endersent_step3",
+      "progression_reshuffled:endersent/endersent_step4"
+    ]
+  }
+}

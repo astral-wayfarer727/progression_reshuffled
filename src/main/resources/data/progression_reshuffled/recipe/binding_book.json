@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#C#",
+    "RDR",
+    "#C#"
+  ],
+  "key": {
+    "#": "minecraft:experience_bottle",
+    "C": "#minecraft:chains",
+    "R": "progression_reshuffled:ruby",
+    "D": [
+      "progression_reshuffled:dormant_enchanted_book",
+      "minecraft:echo_shard"
+    ]
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:binding_curse": 1
+      }
+    },
+    "count": 1
+  }
+}

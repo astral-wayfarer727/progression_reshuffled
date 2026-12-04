@@ -1,0 +1,9 @@
+{
+  "match": {
+    "items": [
+      "progression_reshuffled:wildfire_plating_smithing_template",
+      "progression_reshuffled:wildfire_shield"
+    ]
+  },
+  "luminance": 15
+}

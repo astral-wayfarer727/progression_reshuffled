@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#o#"
+  ],
+  "key": {
+    "#": "minecraft:netherite_scrap",
+    "o": "progression_reshuffled:ruby"
+  },
+  "result": {
+    "id": "progression_reshuffled:wildfire_crown"
+  }
+}

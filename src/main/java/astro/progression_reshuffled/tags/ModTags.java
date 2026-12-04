@@ -6,6 +6,7 @@ import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
+import net.minecraft.world.gen.structure.Structure;
 
 public class ModTags {
     public static class Blocks {
@@ -18,6 +19,7 @@ public class ModTags {
 
     public static class Items {
         public static final TagKey<Item> ENDANIUM_TOOL_MATERIALS = createTag("endanium_tool_materials");
+        public static final TagKey<Item> WILDFIRE_SHIELD_MATERIALS = createTag("wildfire_shield_materials");
         public static final TagKey<Item> REPAIRS_ENDANIUM_ARMOR = createTag("repairs_endanium_armor");
 
         private static TagKey<Item> createTag(String name) {

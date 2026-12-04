@@ -1,8 +1,8 @@
 {
+  "replace": true,
   "item.minecraft.smithing_template.netherite_upgrade.applies_to": "Golden Equipment",
   "item.minecraft.smithing_template.netherite_upgrade.base_slot_description": "Add golden armor, weapon, or tool",
 
-  "replace": true,
   "advancements.story.getting_wood.description": "Obtain a Log from a Tree",
   "advancements.story.getting_wood.title": "Getting Wood",
   "advancements.story.benchmarking.description": "Craft a Crafting Table with four Planks",

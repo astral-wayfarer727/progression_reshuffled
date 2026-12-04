@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:netherite_ingot",
+  "base": "minecraft:shield",
+  "result": {
+    "id": "progression_reshuffled:wildfire_shield"
+  },
+  "template": "progression_reshuffled:wildfire_plating_smithing_template"
+}

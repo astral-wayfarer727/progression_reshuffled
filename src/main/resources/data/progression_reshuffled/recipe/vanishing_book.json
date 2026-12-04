@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#M#",
+    "RDR",
+    "#M#"
+  ],
+  "key": {
+    "#": "minecraft:experience_bottle",
+    "M": "minecraft:phantom_membrane",
+    "R": "progression_reshuffled:ruby",
+    "D": [
+      "progression_reshuffled:dormant_enchanted_book",
+      "minecraft:echo_shard"
+    ]
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:vanishing_curse": 1
+      }
+    },
+    "count": 1
+  }
+}

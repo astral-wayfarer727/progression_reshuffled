@@ -15,5 +15,6 @@ public class PRLootTableProvider extends FabricBlockLootTableProvider {
     @Override
     public void generate() {
         addDrop(ModBlocks.ADVANCED_FURNACE, this::nameableContainerDrops);
+        addDrop(ModBlocks.RUBY_BLOCK);
     }
 }

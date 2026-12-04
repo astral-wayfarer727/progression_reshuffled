@@ -13,6 +13,7 @@ public class ModEquipmentAssets {
     private static final RegistryKey<? extends Registry<EquipmentAsset>> ROOT_ID = RegistryKey.ofRegistry(Identifier.of("equipment_asset"));
 
     public static final RegistryKey<EquipmentAsset> ENDANIUM = id("endanium");
+    public static final RegistryKey<EquipmentAsset> WILDFIRE_CROWN = id("wildfire_crown");
 
     private static RegistryKey<EquipmentAsset> id(String name) {
         return RegistryKey.of(ROOT_ID, Identifier.of(ProgressionReshuffled.MOD_ID, name));
@@ -20,6 +21,7 @@ public class ModEquipmentAssets {
 
     public static void bootstrap(BiConsumer<RegistryKey<EquipmentAsset>, EquipmentModel> consumer) {
         consumer.accept(ModEquipmentAssets.ENDANIUM, endaniumArmor("endanium"));
+        consumer.accept(ModEquipmentAssets.WILDFIRE_CROWN, wildfireCrown("wildfire_crown"));
     }
 
     private static EquipmentModel endaniumArmor(String name) {
@@ -27,6 +29,12 @@ public class ModEquipmentAssets {
                 .addHumanoidLayers(Identifier.of(ProgressionReshuffled.MOD_ID, name))
                 .addLayers(EquipmentModel.LayerType.HORSE_BODY, new EquipmentModel.Layer(Identifier.of(ProgressionReshuffled.MOD_ID, name)))
                 .addLayers(EquipmentModel.LayerType.NAUTILUS_BODY, new EquipmentModel.Layer(Identifier.of(ProgressionReshuffled.MOD_ID, name)))
+                .build();
+    }
+
+    private static EquipmentModel wildfireCrown(String name) {
+        return EquipmentModel.builder()
+                .addHumanoidLayers(Identifier.of(ProgressionReshuffled.MOD_ID, name))
                 .build();
     }
 }

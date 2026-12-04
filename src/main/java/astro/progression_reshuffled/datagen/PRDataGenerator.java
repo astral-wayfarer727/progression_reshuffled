@@ -1,7 +1,5 @@
-package astro.progression_reshuffled;
+package astro.progression_reshuffled.datagen;
 
-import astro.progression_reshuffled.datagen.PRLootTableProvider;
-import astro.progression_reshuffled.datagen.PRModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
@@ -11,5 +9,7 @@ public class PRDataGenerator implements DataGeneratorEntrypoint {
 		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
 		pack.addProvider(PRModelProvider::new);
 		pack.addProvider(PRLootTableProvider::new);
+		pack.addProvider(PREntityTagProvider::new);
+		pack.addProvider(PRItemTagProvider::new);
 	}
 }

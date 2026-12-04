@@ -4,7 +4,7 @@
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ArmorMaterialMixin",
-		"BlazeNerfMixin",
+		"BlazeEntityMixin",
 		"CaveSpiderBuffMixin",
 		"EndermanStepUpMixin",
 		"IronGolemBuffMixin",
@@ -13,7 +13,8 @@
 		"ToolMaterialMixin",
 		"WitherSkeletonMixin",
 		"WolfBuffMixin",
-		"ZombieBuffMixin"
+		"ZombieBuffMixin",
+		"MobSpawnMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

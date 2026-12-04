@@ -34,5 +34,37 @@
   "item.progression_reshuffled.smithing_template.endanium_upgrade.additions_slot_description": "Add Endanium Ingot",
   "item.progression_reshuffled.smithing_template.endanium_upgrade.applies_to": "Diamond Equipment",
   "item.progression_reshuffled.smithing_template.endanium_upgrade.base_slot_description": "Add diamond armor, weapon, or tool",
-  "item.progression_reshuffled.smithing_template.endanium_upgrade.ingredients": "Endanium Ingot"
+  "item.progression_reshuffled.smithing_template.endanium_upgrade.ingredients": "Endanium Ingot",
+
+  "item.progression_reshuffled.ruby": "Ruby",
+  "block.progression_reshuffled.ruby_block": "Block of Ruby",
+  "item.progression_reshuffled.wildfire_plating_smithing_template": "Wildfire Plating Upgrade",
+  "item.progression_reshuffled.wildfire_shield": "Wildfire Shield",
+  "item.progression_reshuffled.wildfire_crown": "Wildfire Crown",
+  "item.progression_reshuffled.smithing_template.wildfire_upgrade.additions_slot_description": "Add Netherite Ingot",
+  "item.progression_reshuffled.smithing_template.wildfire_upgrade.applies_to": "Shield",
+  "item.progression_reshuffled.smithing_template.wildfire_upgrade.base_slot_description": "Add Shield",
+  "item.progression_reshuffled.smithing_template.wildfire_upgrade.ingredients": "Netherite Ingot",
+
+  "entity.progression_reshuffled.deeper": "Deeper",
+  "item.progression_reshuffled.deeper_spawn_egg": "Deeper Spawn Egg",
+  "entity.progression_reshuffled.tarantula": "Tarantula",
+  "item.progression_reshuffled.tarantula_spawn_egg": "Tarantula Spawn Egg",
+  "entity.progression_reshuffled.wildfire": "Wildfire",
+  "item.progression_reshuffled.wildfire_spawn_egg": "Wildfire Spawn Egg",
+  "entity.progression_reshuffled.revenant": "Revenant",
+  "item.progression_reshuffled.revenant_spawn_egg": "Revenant Spawn Egg",
+  "entity.progression_reshuffled.endersent": "Endersent",
+  "item.progression_reshuffled.endersent_spawn_egg": "Endersent Spawn Egg",
+
+  "sounds.progression_reshuffled.revenant_idle": "Revenant groans",
+  "sounds.progression_reshuffled.revenant_hurt": "Revenant hurts",
+  "sounds.progression_reshuffled.revenant_death": "Revenant dies",
+  "sounds.progression_reshuffled.revenant_step": "Footsteps",
+
+  "sounds.progression_reshuffled.endersent_idle": "Endersent vwoops",
+  "sounds.progression_reshuffled.endersent_hurt": "Endersent hurts",
+  "sounds.progression_reshuffled.endersent_angry": "Endersent groans",
+  "sounds.progression_reshuffled.endersent_death": "Endersent dies",
+  "sounds.progression_reshuffled.endersent_step": "Footsteps"
 }
